@@ -1,0 +1,21 @@
+# build artifacts / binaries
+*.exe
+*.dll
+*.apk
+*.aab
+*.idsig
+*.zip
+*.keystore
+*.jks
+.keystore-pass
+token.txt
+*.token
+.env
+__pycache__/
+node_modules/
+build/
+bin/
+obj/
+DerivedData/
+*.log
+.DS_Store
